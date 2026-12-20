@@ -1,0 +1,165 @@
+@font-face{
+    font-family:"inter";
+    src: local("inter"), url("fonts/Inter-regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    }
+ @font-face {
+        font-family:"Noto Serif";
+        src: local("Noto Serif"),url("fonts/NotoSerif-regular.woff2") format("woff2");
+        font-weight: 400;
+        font-style: normal;
+    }
+    
+.inter-400 {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+.inter-500 {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+  }
+  
+.inter-700 {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+  }
+  .noto-sans-old-italic-regular {
+    font-family: "Noto Serif", serif;
+    font-weight: 400;
+    font-style: italic;
+  }
+  
+body {
+    font-family: "inter", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 20px;
+    background-color: #f4f4f9;
+    color: #333333;
+    min-width: 1100px;
+    max-width: 1600px;
+    width: 100% ;
+    margin: 0 auto;
+    }
+    h1 {
+        font-family: Noto serif, 'Times New Roman', Times, serif;
+    }
+.header {
+    display:flex;
+    flex-direction:column;
+    justify-content: space-between;
+    height: 100vh;
+    min-height: 720px;
+    max-height: 800px;
+    padding: 30px 80px 40px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    background-image: url(background_header.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    }
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    }
+.header-content { 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-span-accent {
+    font-style: italic;
+    color: orange;
+    display: block;
+    text-align: left;
+}
+.header-span-sub {
+    color: #000000;
+    font-family: Arial, sans-serif;
+    font-size: 38px;
+    display:block;
+    margin-top: 32px;
+    font-weight: 500;
+    text-align: left;
+}
+.header-description {
+    text-align: left;
+}
+.header-info {
+    max-width: 550px;
+}
+.header-footer {
+   display: flex;
+   justify-content: space-between; 
+   align-items: flex-end;
+}
+.header-paragraph {
+    margin: 0;
+}
+.nav {
+    display: flex;
+    justify-content: space-between;
+    }
+.logo {
+    position: relative;
+    left: -50px;
+    width: 105px;
+    height: 39px;
+    }
+.nav-links {
+display: flex;
+column-gap: 20px;
+list-style-type: none;
+margin: 0;
+padding: 0;
+
+    }
+.nav-link {
+color: #000000;
+text-decoration: none;
+font-weight: 500;
+    }
+.nav-link:hover {
+    color: #2f80ed;
+    }
+.header-image {
+    top: 124px;
+    right: 5px;
+    width: 646px;
+    height: 568px;
+    z-index: 1;
+}
+header nav {
+        color: #000000;
+        text-decoration: none;
+    }
+address.datos-contacto {
+        font-style: normal;
+        font-size: 14px;
+        color: #6f6f6f;
+        margin-top: 15px;
+        border-top: 1px solid #E0E0E0;
+        padding-top: 10px;
+    }
+.item-contacto {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 5px;
+    }
+.item-contacto p {
+        margin: 0;
+    }
+.accent-text {
+        color: #FF976B;
+        font-weight: bold;
+    }
